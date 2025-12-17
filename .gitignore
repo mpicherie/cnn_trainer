@@ -1,0 +1,13 @@
+# Ignorer les dossiers d'images (adapte selon tes noms de dossiers)
+PetImages/
+images_test/
+cats/
+dogs/
+data/
+
+# Ignorer les fichiers système et Python
+__pycache__/
+*.pyc
+.DS_Store
+.env
+venv/
